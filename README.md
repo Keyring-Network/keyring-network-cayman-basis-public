@@ -5,6 +5,7 @@ Public quantitative research, technical notes, and strategy specifications for t
 ## Published
 
 - **Crypto-Equity Basis Risk Premia Index** ([PDF](research/00-crypto-equity-basis-index/00-crypto-equity-basis-index.pdf), [Markdown](research/00-crypto-equity-basis-index/00-crypto-equity-basis-index.md)). Core quantitative research paper introducing the rules-based equity-basis index, backtest results, portfolio construction, and two-layer dynamic margin design across 18 figures.
+- **Auto-Deleveraging Risk on Short Perpetual Swaps** ([PDF](research/07-auto-deleveraging-risk-and-recovery/07-auto-deleveraging-risk-and-recovery.pdf), [Markdown](research/07-auto-deleveraging-risk-and-recovery/07-auto-deleveraging-risk-and-recovery.md)). Research Note 7 measuring weekend perpetual order book depth, stress testing a simultaneous 20% crash across 20 liquid equity perpetuals, comparing forced-closure recovery policies, and setting out active profit-reset and fast-replacement controls across 3 figures.
 
 ## Coming up in this research series
 
@@ -12,12 +13,11 @@ The core paper summarises a broader body of work that we will publish sequential
 
 1. Spot Execution Venues and Price Basis
 2. Tracking Error in Hedged Tokenised Equities
-3. Auto-Deleveraging Risk on Short Perpetual Swaps
-4. Two-Layer Margin and Bridge Stress
-5. Signal Construction and Leverage Limits
-6. Stablecoin Lending and Borrowing Costs
-7. Protocol Architecture and Liquidations
-8. Strategy Rulebook
+3. Two-Layer Margin and Bridge Stress
+4. Signal Construction and Leverage Limits
+5. Stablecoin Lending and Borrowing Costs
+6. Protocol Architecture and Liquidations
+7. Strategy Rulebook
 
 ## Contact
 
