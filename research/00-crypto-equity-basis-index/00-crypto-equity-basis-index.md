@@ -224,4 +224,4 @@ Detailed technical analyses supporting each component of the Crypto-Equity Basis
 - [4] A. McFarlane, "Signal Construction and Leverage Limits," Keyring Research Note 4, Dec. 2026.
 - [5] A. McFarlane, "Protocol Architecture and Liquidations," Keyring Research Note 5, Dec. 2026.
 - [6] A. McFarlane and S. Gujrati, "Tracking Error in Hedged Tokenised Equities," Keyring Research Note 6, Dec. 2026.
-- [7] A. McFarlane and S. Gujrati, "Auto-Deleveraging Risk on Short Perpetual Swaps," Keyring Research Note 7, Dec. 2026.
+- [7] A. McFarlane and S. Gujrati, "Auto-Deleveraging Risk on Short Perpetual Swaps," Keyring Research Note 7, Dec. 2026 ([PDF](../07-auto-deleveraging-risk-and-recovery/07-auto-deleveraging-risk-and-recovery.pdf), [Markdown](../07-auto-deleveraging-risk-and-recovery/07-auto-deleveraging-risk-and-recovery.md)).
